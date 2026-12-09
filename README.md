@@ -1,26 +1,34 @@
 # Hi!! I'm Agustin Ibar, software engineer 👨‍💻
 ![Banner Image](https://www.digitaland.tv/wp-content/uploads/2016/03/banner_developer-.jpg)
 
-## Professional Profile
+Agustín Ibar
+Java Backend Developer · Spring Boot · Oracle SQL
+Buenos Aires Province, Argentina · LinkedIn · Email
 
-I'm a 26-year-old technology enthusiast with a strong background in teamwork, gained during my years in rugby, and a successful career as an executive chef in the gastronomy industry. My journey into technology started with a latent interest, which eventually led me to immerse myself in the world of web development and programming.
+I modernize tax software at ARBA, the revenue agency for the Province of Buenos Aires. I help migrate applications from Natural and Adabas to Java, Spring Boot and Oracle. Through OPERIA, I also build full-stack tools for businesses that manage inventory, contracts and customer inquiries.
+Backend engineering at ARBA
+A small detail in a migration can change a taxpayer’s balance. For example, a legacy record can store an amount and its sign in separate fields. Part of my job is tracing how those fields affect totals and making sure the new implementation preserves the calculation.
+- I work with analysts to clarify how refunds and deductions should appear across reporting periods.
+- I build REST endpoints and integrate Java services with the agency’s electronic notification system, including batch processing and error handling.
+Selected projects
+FP Servicio Inmobiliario · Real estate platform
+I built a public property catalog and a private workspace where staff can publish listings, manage inquiries and track rental contracts. I also developed a WhatsApp pilot that checks listings, filters duplicate messages and hands conversations over to an agent.
 
-## Gastronomy Experience
+Next.js · TypeScript · Supabase · WhatsApp Cloud API
+Fortaleza · Inventory and invoicing
+A building supplier can sell materials today and deliver them weeks later. I built inventory and order workflows that account for scheduled deliveries, along with customer accounts, quotes and electronic invoicing integrations. The project has 204 passing tests.
 
-I began my career as a dishwasher and, over four years, rose to the position of executive chef, overseeing seven kitchens and leading a team of 60 people. During this time, I reached and exceeded all the goals I had set for myself. This experience taught me the importance of adaptability and team management in a multicultural and dynamic environment.
+Next.js · Webhooks · WSAA · WSFE
+Cuenta Clara · Bill comparison
+I’m building a tool that answers a simple question for households in Argentina. Why did my bill go up? It compares two consecutive internet or mobile bills, explains each change in pesos and points to the page where the charge appears. Reviewers can record their own findings before seeing the automated comparison.
 
-## Transition to Technology
+TypeScript · Next.js · PostgreSQL
+Before software
+I worked my way from dishwasher to executive chef in four years, eventually leading 60 people across seven kitchens. That experience still shapes how I design software. When someone asks for an inventory dashboard, my first question is what they need to decide while a customer is waiting.
+Get in touch
+I’m interested in Java backend and full-stack engineering roles, especially on teams modernizing existing systems or building software for day-to-day operations.
 
-My passion for technology ultimately led me to make a career shift. I started with HTML, CSS, and Bootstrap before joining Henry, where I gained skills in Javascript, Node.js, PostgreSQL, and more. The most valuable thing I gained was the ability to work effectively in remote teams, an essential skill in the post-pandemic era.
-
-## Focused on the Future
-
-Currently, after graduating from Henry, I am focused on learning Python, with a particular emphasis on cybersecurity, a field that has always intrigued me. My chameleon-like ability, honed during my time as a chef, allows me to adapt easily to different environments and challenges, which I consider a key advantage in the ever-evolving technology landscape.
-
-I am excited to continue my career in the technology industry, taking on new challenges and achieving even more ambitious goals. My background in teamwork, my ability to adapt to any environment, and my passion for technology make me a valuable asset to any IT team.
-
-
-Feel free to reach out to me at agustinibarperrotta@gmail.com or connect with me on [LinkedIn](https://www.linkedin.com/in/agustin-ibar-59b123215/) for further inquiries or collaborations.
+Message me on LinkedIn · agustinibarperrotta@gmail.com
 
 <!--
 **agustinibar/agustinibar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
